@@ -1,0 +1,31 @@
+<HAScript name="esc" description="" timeout="60000" pausetime="300" promptall="true" blockinput="false" author="PC-ASSESSORIA" creationdate="18/08/2017 12:40:24" supressclearevents="false" usevars="false" ignorepauseforenhancedtn="false" delayifnotenhancedtn="0" ignorepausetimeforenhancedtn="false">
+
+    <screen name="Tela1" entryscreen="true" exitscreen="false" transient="false">
+        <description >
+            <oia status="NOTINHIBITED" optional="false" invertmatch="false" />
+        </description>
+        <actions>
+          	<input value="[clear]" row="0" col="0" movecursor="true" xlatehostkeys="true" encrypted="false" />
+			<pause value="120000"/>
+			        </actions>
+        <nextscreens timeout="0" >
+            <nextscreen name="Tela2" />
+        </nextscreens>
+    </screen>
+
+<screen name="Tela2" entryscreen="true" exitscreen="false" transient="false">
+        <description >
+            <oia status="NOTINHIBITED" optional="false" invertmatch="false" />
+        </description>
+        <actions>
+          	<input value="[clear]" row="0" col="0" movecursor="true" xlatehostkeys="true" encrypted="false" />
+			<pause value="120000"/>
+			        </actions>
+        <nextscreens timeout="0" >
+            <nextscreen name="Tela1" />
+        </nextscreens>
+    </screen>
+
+ 
+
+</HAScript>
